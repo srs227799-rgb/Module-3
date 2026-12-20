@@ -14,7 +14,15 @@ To write a Python program to check whether the string `"google"` is a **palindro
 ## 🧾 Program
 
 Add code here
+s = "google"
+rev = s[::-1]
 
+if s == rev:
+    print("Palindrome")
+else:
+    print("Not Palindrome")
 ## Output
+<img width="360" height="172" alt="image" src="https://github.com/user-attachments/assets/598a7136-89cc-4169-a689-655f893504af" />
 
 ## Result
+Thus, the Python program to check whether the string "google" is a palindrome was executed successfully.
